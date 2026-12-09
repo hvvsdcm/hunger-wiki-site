@@ -1,1 +1,0 @@
-function e(e){let t=e.search(/[?#]/),n=t<0?e:e.slice(0,t),r=t<0?``:e.slice(t),i=`//hunger-wiki-site//${n}`.replace(/\/{2,}/g,`/`);return i+(!/\.[^/]+$/.test(i)&&!i.endsWith(`/`)?`/`:``)+r}export{e as t};

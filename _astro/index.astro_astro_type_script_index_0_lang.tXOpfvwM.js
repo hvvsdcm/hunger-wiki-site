@@ -1,0 +1,1 @@
+import{c as e}from"./store.DgYYQbW-.js";var t=document.querySelector(`.home-tracked-count`);t&&e.subscribe(e=>{t.textContent=String(e.tracked.length),t.hidden=e.tracked.length===0});
